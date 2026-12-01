@@ -22,7 +22,7 @@ Unstoppable execution: delivering exactly what the business infrastructure deman
 
 - **Languages:** Go, Rust, Express, TypeScript, Bash.
 - **Systems:** Linux (AlmaLinux, Debian, Ubuntu).
-- **Security & SOC:** Wazuh (SIEM/XDR), Lynis (Hardening index: 80%), Kali Linux, Tails.
+- **Security & SOC:** Wazuh (SIEM/XDR), Lynis, Kali Linux, Tails.
 - **Infrastructure:** Kubernetes (K3s), Containerization (Docker/Podman), GitHub Actions (CI/CD), ArgoCD, Tailscale.
 - **Data Stores:** Redis, MySQL, PostgreSQL, MongoDB.
 - **Frontend:** Next.js, React, Tailwind CSS, Flutter.
