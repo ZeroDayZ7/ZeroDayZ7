@@ -43,11 +43,11 @@ I maintain a private **K3s cluster** with a fully automated **GitOps pipeline**.
 
   <p>Currently working on <strong>CSOD</strong> (Centralny System Operacyjno-Decyzyjny).</p>
 
+<p>
   <a href="https://www.youtube.com/@ZeroDayZ7" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/YouTube-Watch_Development-red?style=for-the-badge&logo=youtube" alt="YouTube" />
   </a>
-
-<br>
+</p>
 
    <img src="./csof.png" alt="CSOD Project Preview" width="1920">
 
