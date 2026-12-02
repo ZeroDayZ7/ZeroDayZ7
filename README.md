@@ -49,7 +49,7 @@ I maintain a private **K3s cluster** with a fully automated **GitOps pipeline**.
 
    <br>
 
-   <img src="https://i.ibb.co/9KqMHPS/csof.png" alt="CSOD Project Preview" width="1920">
+   <img src="./csof.png" alt="CSOD Project Preview" width="1920">
 
 </div>
 
