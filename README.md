@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/&zwnj;&nbsp;&nbsp;&nbsp;Portfolio&zwnj;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&zwnj;-&zwnj;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R⮟n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&zwnj;-skyblue?style=flat&logo=github&logoColor=white" alt="Email" />
 </a> -->
 
-# **Architecture, Engineering & Security Focus**
+## **Architecture, Engineering & Security Focus**
 
 Unstoppable execution: delivering exactly what the business infrastructure demands.
 
@@ -18,7 +18,7 @@ Unstoppable execution: delivering exactly what the business infrastructure deman
 - **Security Standards:** Exploring **OWASP ASVS** (L1-L3) to ensure application-level security, utilizing **FFI** to integrate memory-safe **Rust** modules into cross-platform **Flutter** applications.
 - **Cloud-Native Networking:** Advanced troubleshooting of **CNI (Flannel)** and **Tailscale Mesh VPN** integration, resolving **Netfilter/Firewalld** isolation and complex routing conflicts.
 
-# **Technical Stack**
+## **Technical Stack**
 
 - **Languages:** Go, Rust, Express, TypeScript, Bash.
 - **Systems:** Linux (AlmaLinux, Debian, Ubuntu).
@@ -33,7 +33,7 @@ Unstoppable execution: delivering exactly what the business infrastructure deman
 
 </div>
 
-# **Core Infrastructure Highlights**
+## **Core Infrastructure Highlights**
 
 I maintain a private **K3s cluster** with a fully automated **GitOps pipeline**. All services are deployed via **ArgoCD** with strict environment separation (Staging/Production) and professional secret management.
 
@@ -53,8 +53,6 @@ I maintain a private **K3s cluster** with a fully automated **GitOps pipeline**.
 
 </div>
 
----
-
-# **The Stack I Master**
+## **The Stack I Master**
 
 [![My Skills](https://skillicons.dev/icons?i=go,rust,ts,js,python,bash,cs,php,nodejs,express,react,nextjs,vue,nuxtjs,tailwind,docker,kubernetes,linux,debian,redhat,git,github,githubactions,postgres,mysql,redis,vscode,pnpm,npm,powershell)](https://skillicons.dev)
