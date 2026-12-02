@@ -47,7 +47,7 @@ I maintain a private **K3s cluster** with a fully automated **GitOps pipeline**.
     <img src="https://img.shields.io/badge/YouTube-Watch_Development-red?style=for-the-badge&logo=youtube" alt="YouTube" />
   </a>
 
-   <br>
+<br><br>
 
    <img src="./csof.png" alt="CSOD Project Preview" width="1920">
 
